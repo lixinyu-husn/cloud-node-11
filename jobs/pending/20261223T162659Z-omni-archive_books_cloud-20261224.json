@@ -1,0 +1,10 @@
+{
+  "id": "omni-archive_books_cloud-20261224",
+  "type": "python",
+  "timeout": 180,
+  "payload": {
+    "code": "import os, json, urllib.request, ssl, datetime, concurrent.futures\nOUT = os.environ[\"CLOUD_RESULT_DIR\"]\nCTX = ssl._create_unverified_context()\nUA = {\"User-Agent\": \"OmniVirtualIntel/1.0 (cloud fleet)\"}\ndef getj(u, t=18):\n    req = urllib.request.Request(u, headers=UA)\n    with urllib.request.urlopen(req, timeout=t, context=CTX) as r:\n        return json.loads(r.read(4*1024*1024).decode(\"utf-8\", \"replace\"))\ndef gett(u, t=18):\n    req = urllib.request.Request(u, headers=UA)\n    with urllib.request.urlopen(req, timeout=t, context=CTX) as r:\n        return r.read(4*1024*1024).decode(\"utf-8\", \"replace\")\n\nout = {\"platform\": \"Internet Archive / Gutenberg\"}\ntry:\n    d = getj(\"https://archive.org/advancedsearch.php?q=subject%3Acomputer&fl%5B%5D=identifier,title,creator,year&rows=50&page=1&output=json\", 20)\n    out[\"archive\"] = d.get(\"response\", {}).get(\"docs\")\nexcept Exception as e:\n    out[\"archive_error\"] = str(e)[:180]\ntry:\n    import re\n    html = gett(\"https://www.gutenberg.org/ebooks/search/?sort_order=downloads\", 15)\n    out[\"gutenberg\"] = [{\"id\": i, \"title\": t.strip()} for i, t in re.findall(r'href=\"/ebooks/(\\d+)\"[^>]*>([^<]{2,160})<', html)[:60]]\nexcept Exception as e:\n    out[\"gutenberg_error\"] = str(e)[:180]\nopen(os.path.join(OUT, \"_result.json\"), \"w\", encoding=\"utf-8\").write(json.dumps(out, ensure_ascii=False, indent=2))\nprint(\"archive\", len(out.get(\"archive\") or []), \"gutenberg\", len(out.get(\"gutenberg\") or []))\n"
+  },
+  "created_at": "2026-12-23T16:26:59+00:00",
+  "created_by": "local-submit"
+}
