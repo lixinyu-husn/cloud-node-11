@@ -1,0 +1,256 @@
+{
+  "platform": "Wikidata SPARQL",
+  "count": 50,
+  "items": [
+    {
+      "uri": "http://www.wikidata.org/entity/Q95",
+      "label": "Google",
+      "desc": null
+    },
+    {
+      "uri": "http://www.wikidata.org/entity/Q248",
+      "label": "英特尔",
+      "desc": null
+    },
+    {
+      "uri": "http://www.wikidata.org/entity/Q312",
+      "label": "蘋果公司",
+      "desc": null
+    },
+    {
+      "uri": "http://www.wikidata.org/entity/Q380",
+      "label": "Meta Platforms",
+      "desc": null
+    },
+    {
+      "uri": "http://www.wikidata.org/entity/Q1343",
+      "label": "TogliattiAzot",
+      "desc": null
+    },
+    {
+      "uri": "http://www.wikidata.org/entity/Q1418",
+      "label": "诺基亚",
+      "desc": null
+    },
+    {
+      "uri": "http://www.wikidata.org/entity/Q1422",
+      "label": "尤文图斯足球俱乐部",
+      "desc": null
+    },
+    {
+      "uri": "http://www.wikidata.org/entity/Q1902",
+      "label": "Mercedes-Benz Mobility Services",
+      "desc": null
+    },
+    {
+      "uri": "http://www.wikidata.org/entity/Q2188",
+      "label": "居伦代尔",
+      "desc": null
+    },
+    {
+      "uri": "http://www.wikidata.org/entity/Q2309",
+      "label": "奧托瓦茲汽車集團",
+      "desc": null
+    },
+    {
+      "uri": "http://www.wikidata.org/entity/Q2311",
+      "label": "空中客车集团",
+      "desc": null
+    },
+    {
+      "uri": "http://www.wikidata.org/entity/Q3122",
+      "label": "Home Instead Senior Care",
+      "desc": null
+    },
+    {
+      "uri": "http://www.wikidata.org/entity/Q3310",
+      "label": "萨科公司",
+      "desc": null
+    },
+    {
+      "uri": "http://www.wikidata.org/entity/Q3312",
+      "label": "Piraeus Bank",
+      "desc": null
+    },
+    {
+      "uri": "http://www.wikidata.org/entity/Q3884",
+      "label": "亞馬遜",
+      "desc": null
+    },
+    {
+      "uri": "http://www.wikidata.org/entity/Q3895",
+      "label": "阿迪达斯",
+      "desc": null
+    },
+    {
+      "uri": "http://www.wikidata.org/entity/Q4294",
+      "label": "Facit catalog",
+      "desc": null
+    },
+    {
+      "uri": "http://www.wikidata.org/entity/Q4585",
+      "label": "沙发冲浪",
+      "desc": null
+    },
+    {
+      "uri": "http://www.wikidata.org/entity/Q4990",
+      "label": "乌尔苏斯啤酒",
+      "desc": null
+    },
+    {
+      "uri": "http://www.wikidata.org/entity/Q4995",
+      "label": "南非米勒",
+      "desc": null
+    },
+    {
+      "uri": "http://www.wikidata.org/entity/Q5281",
+      "label": "Yandex",
+      "desc": null
+    },
+    {
+      "uri": "http://www.wikidata.org/entity/Q6442",
+      "label": "漢堡高速交通",
+      "desc": null
+    },
+    {
+      "uri": "http://www.wikidata.org/entity/Q6795",
+      "label": "Dresden Porcelain",
+      "desc": null
+    },
+    {
+      "uri": "http://www.wikidata.org/entity/Q7414",
+      "label": "华特迪士尼公司",
+      "desc": null
+    },
+    {
+      "uri": "http://www.wikidata.org/entity/Q7527",
+      "label": "Oaklandish",
+      "desc": null
+    },
+    {
+      "uri": "http://www.wikidata.org/entity/Q8061",
+      "label": "DNA",
+      "desc": null
+    },
+    {
+      "uri": "http://www.wikidata.org/entity/Q8322",
+      "label": "Atmosphere Visual Effects",
+      "desc": null
+    },
+    {
+      "uri": "http://www.wikidata.org/entity/Q8538",
+      "label": "圖像引擎",
+      "desc": null
+    },
+    {
+      "uri": "http://www.wikidata.org/entity/Q8681",
+      "label": "泛美航空",
+      "desc": null
+    },
+    {
+      "uri": "http://www.wikidata.org/entity/Q8774",
+      "label": "國際航空集團",
+      "desc": null
+    },
+    {
+      "uri": "http://www.wikidata.org/entity/Q8787",
+      "label": "寰宇一家",
+      "desc": null
+    },
+    {
+      "uri": "http://www.wikidata.org/entity/Q8793",
+      "label": "波音民用飞机集团",
+      "desc": null
+    },
+    {
+      "uri": "http://www.wikidata.org/entity/Q9396",
+      "label": "德国电信",
+      "desc": null
+    },
+    {
+      "uri": "http://www.wikidata.org/entity/Q9401",
+      "label": "巴斯夫",
+      "desc": null
+    },
+    {
+      "uri": "http://www.wikidata.org/entity/Q11207",
+      "label": "阿萊",
+      "desc": null
+    },
+    {
+      "uri": "http://www.wikidata.org/entity/Q11289",
+      "label": "潘那維申公司",
+      "desc": null
+    },
+    {
+      "uri": "http://www.wikidata.org/entity/Q11407",
+      "label": "威睿",
+      "desc": null
+    },
+    {
+      "uri": "http://www.wikidata.org/entity/Q11463",
+      "label": "Adobe",
+      "desc": null
+    },
+    {
+      "uri": "http://www.wikidata.org/entity/Q12221",
+      "label": "Starobrno Brewery",
+      "desc": null
+    },
+    {
+      "uri": "http://www.wikidata.org/entity/Q13683",
+      "label": "紐約泛歐證交所",
+      "desc": null
+    },
+    {
+      "uri": "http://www.wikidata.org/entity/Q13920",
+      "label": "Room to Read",
+      "desc": null
+    },
+    {
+      "uri": "http://www.wikidata.org/entity/Q13977",
+      "label": "彭博有限合夥企業",
+      "desc": null
+    },
+    {
+      "uri": "http://www.wikidata.org/entity/Q14647",
+      "label": "昇陽電腦",
+      "desc": null
+    },
+    {
+      "uri": "http://www.wikidata.org/entity/Q14772",
+      "label": "百度",
+      "desc": null
+    },
+    {
+      "uri": "http://www.wikidata.org/entity/Q14799",
+      "label": "联想集团",
+      "desc": null
+    },
+    {
+      "uri": "http://www.wikidata.org/entity/Q15330",
+      "label": "Q15330",
+      "desc": null
+    },
+    {
+      "uri": "http://www.wikidata.org/entity/Q15797",
+      "label": "Schlesischer Bankverein",
+      "desc": null
+    },
+    {
+      "uri": "http://www.wikidata.org/entity/Q15805",
+      "label": "和記黃埔",
+      "desc": null
+    },
+    {
+      "uri": "http://www.wikidata.org/entity/Q17957",
+      "label": "寂寞星球",
+      "desc": null
+    },
+    {
+      "uri": "http://www.wikidata.org/entity/Q18224",
+      "label": "马士基",
+      "desc": null
+    }
+  ]
+}

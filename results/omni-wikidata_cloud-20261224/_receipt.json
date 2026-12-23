@@ -1,0 +1,27 @@
+{
+  "id": "omni-wikidata_cloud-20261224",
+  "status": "ok",
+  "started_at": "2026-12-23T16:26:21+00:00",
+  "finished_at": "2026-12-23T16:26:23+00:00",
+  "duration_sec": 1.96,
+  "runner": "github-actions",
+  "runner_os": "posix",
+  "payload": {
+    "type": "python",
+    "keys": [
+      "code"
+    ]
+  },
+  "files": [
+    {
+      "path": "_result.json",
+      "bytes": 5977
+    },
+    {
+      "path": "job.py",
+      "bytes": 1410
+    }
+  ],
+  "stdout_tail": "wikidata 50\n",
+  "exit_code": 0
+}
