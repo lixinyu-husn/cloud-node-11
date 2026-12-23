@@ -1,0 +1,27 @@
+{
+  "id": "omni-archive_books_cloud-20261224",
+  "status": "ok",
+  "started_at": "2026-12-23T16:27:22+00:00",
+  "finished_at": "2026-12-23T16:27:23+00:00",
+  "duration_sec": 0.89,
+  "runner": "github-actions",
+  "runner_os": "posix",
+  "payload": {
+    "type": "python",
+    "keys": [
+      "code"
+    ]
+  },
+  "files": [
+    {
+      "path": "_result.json",
+      "bytes": 8077
+    },
+    {
+      "path": "job.py",
+      "bytes": 1439
+    }
+  ],
+  "stdout_tail": "archive 50 gutenberg 0\n",
+  "exit_code": 0
+}
