@@ -1,0 +1,23 @@
+{
+  "id": "omni-wiki_titles_cloud-20261224",
+  "status": "failed",
+  "started_at": "2026-12-23T16:33:18+00:00",
+  "finished_at": "2026-12-23T16:33:20+00:00",
+  "duration_sec": 2.4,
+  "runner": "github-actions",
+  "runner_os": "posix",
+  "payload": {
+    "type": "python",
+    "keys": [
+      "code"
+    ]
+  },
+  "files": [
+    {
+      "path": "job.py",
+      "bytes": 3262
+    }
+  ],
+  "stdout_tail": "\n[stderr]\nTraceback (most recent call last):\n  File \"/home/runner/work/cloud-node-11/cloud-node-11/results/omni-wiki_titles_cloud-20261224/job.py\", line 59, in <module>\n    raw_n, comp_n = gz(\"\\n\".join(ts), \"shards/wiki_titles_%s.txt.gz\" % lang, \"Wikipedia %s titles\" % lang)\n                       ^^^^^^^^^^^^^\nTypeError: sequence item 5000: expected str instance, dict found\n",
+  "exit_code": 1
+}
