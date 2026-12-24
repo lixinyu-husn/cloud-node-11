@@ -1,0 +1,31 @@
+{
+  "id": "omni-wiki_titles_zh_cloud-20261224T005200Z",
+  "status": "ok",
+  "started_at": "2026-12-24T00:52:39+00:00",
+  "finished_at": "2026-12-24T00:52:41+00:00",
+  "duration_sec": 2.23,
+  "runner": "github-actions",
+  "runner_os": "posix",
+  "payload": {
+    "type": "python",
+    "keys": [
+      "code"
+    ]
+  },
+  "files": [
+    {
+      "path": "_result.json",
+      "bytes": 341
+    },
+    {
+      "path": "job.py",
+      "bytes": 2054
+    },
+    {
+      "path": "shards/wiki_titles_zh.txt.gz",
+      "bytes": 27698
+    }
+  ],
+  "stdout_tail": "wiki zh 5000 errors 1\n",
+  "exit_code": 0
+}
