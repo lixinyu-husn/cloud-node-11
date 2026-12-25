@@ -1,0 +1,30 @@
+{
+  "id": "perf-e2e-20261225-1",
+  "status": "ok",
+  "started_at": "2026-12-25T15:16:12+00:00",
+  "finished_at": "2026-12-25T15:16:12+00:00",
+  "duration_sec": 0.07,
+  "runner": "github-actions",
+  "runner_os": "posix",
+  "payload": {
+    "type": "fetch",
+    "keys": [
+      "urls"
+    ]
+  },
+  "files": [
+    {
+      "path": "fetch_000.txt",
+      "bytes": 242
+    },
+    {
+      "path": "index.json",
+      "bytes": 165
+    }
+  ],
+  "stdout_tail": "fetched 1 urls, ok=1",
+  "fetch_summary": {
+    "total": 1,
+    "ok": 1
+  }
+}
