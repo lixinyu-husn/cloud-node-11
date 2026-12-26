@@ -1,0 +1,28 @@
+{
+  "id": "qqlearn-deep-protocol-20261226",
+  "status": "ok",
+  "started_at": "2026-12-26T02:57:20+00:00",
+  "finished_at": "2026-12-26T02:57:26+00:00",
+  "duration_sec": 5.98,
+  "runner": "github-actions",
+  "runner_os": "posix",
+  "payload": {
+    "type": "python",
+    "keys": [
+      "entry",
+      "files"
+    ]
+  },
+  "files": [
+    {
+      "path": "deep_protocol.json",
+      "bytes": 13134
+    },
+    {
+      "path": "deep_protocol.py",
+      "bytes": 3390
+    }
+  ],
+  "stdout_tail": "DOC OneBot v11 API 规范\nDOC OneBot v11 简介\nDOC OneBot v11 实现列表\nDOC QQ开放平台机器人FAQ\nDOC QQ开放平台机器人简介\nDOC NapCat 文档首页\nDOC NapCatQQ README\nDOC Lagrange.Core README\nDOC go-cqhttp README\nDOC Icalingua++ README\nDOC MYQQ README\nDOC QQ群官网\nDOC 腾讯QQ安全中心\nDONE /home/runner/work/cloud-node-11/cloud-node-11/results/qqlearn-deep-protocol-20261226/deep_protocol.json 13134\n",
+  "exit_code": 0
+}
