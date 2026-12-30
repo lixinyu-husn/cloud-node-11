@@ -1,0 +1,23 @@
+{
+  "id": "v52-12",
+  "status": "failed",
+  "started_at": "2026-12-30T03:30:42+00:00",
+  "finished_at": "2026-12-30T03:30:42+00:00",
+  "duration_sec": 0.09,
+  "runner": "github-actions",
+  "runner_os": "posix",
+  "payload": {
+    "type": "python",
+    "keys": [
+      "code"
+    ]
+  },
+  "files": [
+    {
+      "path": "job.py",
+      "bytes": 11017
+    }
+  ],
+  "stdout_tail": "\n[stderr]\nTraceback (most recent call last):\n  File \"/home/runner/work/cloud-node-11/cloud-node-11/results/v52-12/job.py\", line 199, in <module>\n    SPEC = {\"domain\": \"news_google_zh\", \"category\": \"text\", \"base\": \"https://news.google.com/rss/search?q={q}&hl=zh-CN&gl=CN&ceid=CN:zh-Hans\", \"kind\": \"xml_item\", \"path\": \"\", \"regex\": \"\", \"fields\": {}, \"queries\": [\"人工智能\", \"机器学习\", \"大模型\", \"芯片\", \"新能源\", \"航天\", \"量子计算\", \"网络安全\", \"生物医药\", \"数字经济\"], \"pages\": 1, \"cloud\": true, \"bot\": false, \"prefix\": \"\", \"opts\": {}, \"note\": \"Google News 中文全语种聚合\"}\n                                                                                                                                                                                                                                                                                                                                                        ^^^^\nNameError: name 'true' is not defined. Did you mean: 'True'?\n",
+  "exit_code": 1
+}
