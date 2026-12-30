@@ -1,0 +1,21 @@
+{
+  "key_id": "K12",
+  "generation": 1,
+  "salt": "c84f9de9d3d4cd525f6f2b0ee443e12b",
+  "owner_name": "豆奶",
+  "owner_uid": "c40b6aa2-de1e-49ba-8d50-144411fe78e6",
+  "base_fp": "3d6bbaab9402",
+  "server_repo": "lixinyu-husn/cloud-node-11",
+  "envelope": "keys/K12-gen1.enc",
+  "cron": "11 */2 * * *",
+  "concurrency_group": "eternal-K12",
+  "triad_group": "T04",
+  "triad_role": "C",
+  "peers": [
+    "K10",
+    "K11",
+    "K49",
+    "K50"
+  ],
+  "credential_status": "active"
+}
