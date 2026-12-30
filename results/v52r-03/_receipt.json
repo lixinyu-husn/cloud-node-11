@@ -1,0 +1,43 @@
+{
+  "id": "v52r-03",
+  "status": "ok",
+  "started_at": "2026-12-30T04:15:13+00:00",
+  "finished_at": "2026-12-30T04:15:15+00:00",
+  "duration_sec": 1.92,
+  "runner": "github-actions",
+  "runner_os": "posix",
+  "payload": {
+    "type": "python",
+    "keys": [
+      "code"
+    ]
+  },
+  "files": [
+    {
+      "path": "job.py",
+      "bytes": 14105
+    },
+    {
+      "path": "knowledge_wikipedia_ja.json",
+      "bytes": 103407
+    },
+    {
+      "path": "news_google_en.json",
+      "bytes": 298432
+    },
+    {
+      "path": "scholar_doaj.json",
+      "bytes": 332
+    },
+    {
+      "path": "social_zhihu_hot.json",
+      "bytes": 269
+    },
+    {
+      "path": "software_jetbrains.json",
+      "bytes": 345
+    }
+  ],
+  "stdout_tail": "DOMAIN knowledge_wikipedia_ja 191 \nDOMAIN news_google_en 402 \nDOMAIN social_zhihu_hot 0 HTTP Error 401: Authorization Required\nDOMAIN scholar_doaj 0 HTTP Error 403: Forbidden\nDOMAIN software_jetbrains 0 HTTP Error 400: Bad Request\n",
+  "exit_code": 0
+}

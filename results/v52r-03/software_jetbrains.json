@@ -1,0 +1,1 @@
+{"lane": 3, "domain": "software_jetbrains", "category": "software", "url": "https://plugins.jetbrains.com/api/searchPlugins?query=code&max=100", "count": 0, "error": "HTTP Error 400: Bad Request", "errors": ["HTTP Error 400: Bad Request", "HTTP Error 400: Bad Request", "HTTP Error 400: Bad Request", "HTTP Error 400: Bad Request"], "items": []}
